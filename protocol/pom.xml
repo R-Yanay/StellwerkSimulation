@@ -10,7 +10,7 @@
         <version>0.1.0-SNAPSHOT</version>
     </parent>
 
-    <!-- Telegrams, encoder/decoder and reason codes, shared by all programs. Plain Java only. -->
+    <!-- Telegramme, Encoder/Decoder und ReasonCodes, von allen Programmen genutzt. Nur reines Java. -->
     <artifactId>protocol</artifactId>
     <name>StellwerkSimulation Protocol</name>
 

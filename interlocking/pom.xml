@@ -10,7 +10,7 @@
         <version>0.1.0-SNAPSHOT</version>
     </parent>
 
-    <!-- The interlocking program: safety logic, track layout, TCP server, web view and monitor. -->
+    <!-- Das Stellwerk-Programm: Sicherheitslogik, Streckenplan, TCP-Server, Web-Ansicht und Monitor. -->
     <artifactId>interlocking</artifactId>
     <name>StellwerkSimulation Interlocking</name>
 
@@ -31,7 +31,7 @@
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-api</artifactId>
         </dependency>
-        <!-- Logging implementation: only needed when the program runs, not for compiling. -->
+        <!-- Logging-Implementierung: nur zur Laufzeit nötig, nicht zum Kompilieren. -->
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-simple</artifactId>
